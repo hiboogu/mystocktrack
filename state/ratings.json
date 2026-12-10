@@ -1,6 +1,16 @@
 {
   "5803.T": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 224.1171,
+      "multiple": 14.64,
+      "price": 2390.0,
+      "rating": "強力買進",
+      "target": 3281.07,
+      "upside": 0.3728345760669456
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 224.1171,
@@ -9,20 +19,20 @@
       "rating": "強力買進",
       "target": 3276.59,
       "upside": 0.3732574578373846
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 224.1171,
-      "multiple": 14.87,
-      "price": 2427.0,
-      "rating": "強力買進",
-      "target": 3332.62,
-      "upside": 0.3731444476308199
     }
   },
   "6861.T": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 507.3982,
+      "multiple": 34.23,
+      "price": 15355.0,
+      "rating": "中立",
+      "target": 17368.24,
+      "upside": 0.1311129953565613
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 507.3982,
@@ -31,20 +41,20 @@
       "rating": "中立",
       "target": 17251.54,
       "upside": 0.13124842360655742
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 507.3982,
-      "multiple": 34.09,
-      "price": 15290.0,
-      "rating": "中立",
-      "target": 17297.2,
-      "upside": 0.1312756244015698
     }
   },
   "6920.T": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 953.1485,
+      "multiple": 47.88,
+      "price": 37110.0,
+      "rating": "買進",
+      "target": 45636.75,
+      "upside": 0.2297696087308001
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 953.1485,
@@ -53,20 +63,20 @@
       "rating": "買進",
       "target": 45322.21,
       "upside": 0.23594794586855738
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 953.1485,
-      "multiple": 48.49,
-      "price": 38050.0,
-      "rating": "買進",
-      "target": 46218.17,
-      "upside": 0.21466940249671485
     }
   },
   "AMD": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 9.9817,
+      "multiple": 56.08,
+      "price": 437.85,
+      "rating": "買進",
+      "target": 559.72,
+      "upside": 0.2783460538942446
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 9.9856,
@@ -75,31 +85,21 @@
       "rating": "強力買進",
       "target": 545.76,
       "upside": 0.30265999756809236
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 9.9856,
-      "multiple": 55.38,
-      "price": 428.69,
-      "rating": "買進",
-      "target": 553.05,
-      "upside": 0.29009750402469825
     }
   },
   "CRBG": {
     "current": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "method": "PE",
       "metric_6m": 4.8041,
-      "multiple": 7.15,
-      "price": 33.97,
+      "multiple": 7.14,
+      "price": 33.87,
       "rating": "中立",
-      "target": 34.35,
-      "upside": 0.01117245409651546
+      "target": 34.3,
+      "upside": 0.012739571352895052
     },
     "previous": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 4.8041,
       "multiple": 7.15,
@@ -111,7 +111,7 @@
   },
   "CRNC": {
     "current": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "method": "PE",
       "metric_6m": 0.9367,
       "multiple": 10.0,
@@ -121,18 +121,28 @@
       "upside": 0.14228051437472145
     },
     "previous": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 0.9367,
-      "multiple": 9.8,
-      "price": 8.04,
+      "multiple": 10.0,
+      "price": 8.2,
       "rating": "中立",
-      "target": 9.18,
-      "upside": 0.1417121944717492
+      "target": 9.37,
+      "upside": 0.14228051437472145
     }
   },
   "DAL": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 5.2402,
+      "multiple": 12.66,
+      "price": 82.14,
+      "rating": "降低持股",
+      "target": 66.37,
+      "upside": -0.19202110064339917
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 5.2402,
@@ -141,20 +151,20 @@
       "rating": "降低持股",
       "target": 65.06,
       "upside": -0.18105073891475132
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 5.196,
-      "multiple": 12.53,
-      "price": 80.61,
-      "rating": "降低持股",
-      "target": 65.08,
-      "upside": -0.1926556908915007
     }
   },
   "DHR": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 8.7693,
+      "multiple": 26.71,
+      "price": 230.65,
+      "rating": "中立",
+      "target": 234.23,
+      "upside": 0.015517353558317959
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 8.7661,
@@ -163,20 +173,20 @@
       "rating": "中立",
       "target": 236.73,
       "upside": 0.004700174882279029
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 8.7661,
-      "multiple": 26.87,
-      "price": 233.3,
-      "rating": "中立",
-      "target": 235.5,
-      "upside": 0.009430770764945473
     }
   },
   "DVN": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 5.891,
+      "multiple": 8.29,
+      "price": 43.45,
+      "rating": "中立",
+      "target": 48.81,
+      "upside": 0.12328962354425843
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 5.946,
@@ -185,20 +195,20 @@
       "rating": "中立",
       "target": 49.2,
       "upside": 0.1342434252765634
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 5.946,
-      "multiple": 8.27,
-      "price": 43.31,
-      "rating": "中立",
-      "target": 49.17,
-      "upside": 0.1353901925832106
     }
   },
   "FRVO": {
     "current": {
+      "date": "2026-12-10",
+      "method": null,
+      "metric_6m": null,
+      "multiple": null,
+      "price": 12.829999923706055,
+      "rating": "未評等",
+      "target": null,
+      "upside": null
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": null,
       "metric_6m": null,
@@ -207,20 +217,20 @@
       "rating": "未評等",
       "target": null,
       "upside": null
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": null,
-      "metric_6m": null,
-      "multiple": null,
-      "price": 11.829999923706055,
-      "rating": "未評等",
-      "target": null,
-      "upside": null
     }
   },
   "HON": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 8.7816,
+      "multiple": 13.51,
+      "price": 235.83,
+      "rating": "未評等",
+      "target": 118.68,
+      "upside": -0.49674433923372197
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 8.7816,
@@ -229,20 +239,20 @@
       "rating": "未評等",
       "target": 117.41,
       "upside": -0.4932694918151974
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 8.7816,
-      "multiple": 13.32,
-      "price": 230.25,
-      "rating": "未評等",
-      "target": 116.97,
-      "upside": -0.4919853237785017
     }
   },
   "IE": {
     "current": {
+      "date": "2026-12-10",
+      "method": null,
+      "metric_6m": null,
+      "multiple": null,
+      "price": 5.710000038146973,
+      "rating": "未評等",
+      "target": null,
+      "upside": null
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": null,
       "metric_6m": null,
@@ -251,20 +261,20 @@
       "rating": "未評等",
       "target": null,
       "upside": null
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": null,
-      "metric_6m": null,
-      "multiple": null,
-      "price": 5.789999961853027,
-      "rating": "未評等",
-      "target": null,
-      "upside": null
     }
   },
   "INTC": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 1.4596,
+      "multiple": 39.5,
+      "price": 57.55,
+      "rating": "中立",
+      "target": 57.65,
+      "upside": 0.0016769385615786891
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 1.4578,
@@ -273,20 +283,20 @@
       "rating": "中立",
       "target": 56.42,
       "upside": 0.019281816717265254
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 1.4578,
-      "multiple": 38.8,
-      "price": 55.64,
-      "rating": "中立",
-      "target": 56.57,
-      "upside": 0.01672030320914497
     }
   },
   "IOT": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 0.8494,
+      "multiple": 52.81,
+      "price": 41.72,
+      "rating": "中立",
+      "target": 44.85,
+      "upside": 0.07513663201288012
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 0.8494,
@@ -295,20 +305,20 @@
       "rating": "中立",
       "target": 46.63,
       "upside": 0.07516405691489747
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 0.8494,
-      "multiple": 53.35,
-      "price": 42.15,
-      "rating": "中立",
-      "target": 45.31,
-      "upside": 0.07504992549475675
     }
   },
   "KBR": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 4.0886,
+      "multiple": 9.28,
+      "price": 37.69,
+      "rating": "中立",
+      "target": 37.94,
+      "upside": 0.006691679025753183
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 4.0961,
@@ -317,20 +327,20 @@
       "rating": "中立",
       "target": 38.3,
       "upside": 0.008652456379636186
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 4.0961,
-      "multiple": 9.34,
-      "price": 37.93,
-      "rating": "中立",
-      "target": 38.26,
-      "upside": 0.00863626923777061
     }
   },
   "NVDA": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 11.0734,
+      "multiple": 15.83,
+      "price": 132.82,
+      "rating": "強力買進",
+      "target": 175.29,
+      "upside": 0.3197704587691046
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 11.074,
@@ -339,20 +349,20 @@
       "rating": "強力買進",
       "target": 171.43,
       "upside": 0.32007707988825596
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 11.074,
-      "multiple": 15.6,
-      "price": 130.87,
-      "rating": "強力買進",
-      "target": 172.75,
-      "upside": 0.32004351222988436
     }
   },
   "OWLS": {
     "current": {
+      "date": "2026-12-10",
+      "method": null,
+      "metric_6m": null,
+      "multiple": null,
+      "price": 1.440000057220459,
+      "rating": "投機",
+      "target": null,
+      "upside": null
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": null,
       "metric_6m": null,
@@ -361,20 +371,20 @@
       "rating": "投機",
       "target": null,
       "upside": null
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": null,
-      "metric_6m": null,
-      "multiple": null,
-      "price": 1.559999942779541,
-      "rating": "投機",
-      "target": null,
-      "upside": null
     }
   },
   "PATH": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 0.8148,
+      "multiple": 12.09,
+      "price": 9.79,
+      "rating": "中立",
+      "target": 9.85,
+      "upside": 0.006236255197637153
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 0.8169,
@@ -383,16 +393,6 @@
       "rating": "中立",
       "target": 10.44,
       "upside": 0.008718571517333462
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 0.8169,
-      "multiple": 12.74,
-      "price": 10.32,
-      "rating": "中立",
-      "target": 10.41,
-      "upside": 0.00848460346560831
     }
   },
   "SOUN": {
@@ -419,6 +419,16 @@
   },
   "TRMB": {
     "current": {
+      "date": "2026-12-10",
+      "method": "PE",
+      "metric_6m": 3.7694,
+      "multiple": 15.52,
+      "price": 54.46,
+      "rating": "中立",
+      "target": 58.5,
+      "upside": 0.07421428173838684
+    },
+    "previous": {
       "date": "2026-12-09",
       "method": "PE",
       "metric_6m": 3.7694,
@@ -427,35 +437,25 @@
       "rating": "中立",
       "target": 58.8,
       "upside": 0.07383611764788656
-    },
-    "previous": {
-      "date": "2026-12-08",
-      "method": "PE",
-      "metric_6m": 3.7694,
-      "multiple": 15.62,
-      "price": 54.82,
-      "rating": "中立",
-      "target": 58.88,
-      "upside": 0.0740359928451253
     }
   },
   "USAR": {
     "current": {
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "method": null,
       "metric_6m": null,
       "multiple": null,
-      "price": 6.375,
+      "price": 7.070000171661377,
       "rating": "未評等",
       "target": null,
       "upside": null
     },
     "previous": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "method": null,
       "metric_6m": null,
       "multiple": null,
-      "price": 6.699999809265137,
+      "price": 6.375,
       "rating": "未評等",
       "target": null,
       "upside": null
